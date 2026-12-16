@@ -1,0 +1,17 @@
+[
+  {
+    "id": "FarmA",
+    "amount": 2,
+    "unit_name": "L"
+  },
+  {
+    "id": "FarmB",
+    "amount": 750,
+    "unit_name": "mL"
+  },
+  {
+    "id": "FarmC",
+    "amount": 1,
+    "unit_name": "L"
+  }
+]
