@@ -1,6 +1,6 @@
 # Reconcile mixed units
 
-**Dairy collection** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3103) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#reconcile-mixed-units)
+**Dairy collection** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3103)
 
 **How much milk reached the depot?** Adding two litres and seven hundred fifty millilitres as plain numbers gives nonsense. The unit tells us how large a number really is.
 
